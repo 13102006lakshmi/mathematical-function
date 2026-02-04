@@ -1,0 +1,9 @@
+grades = [85,92,78,96,88]
+print(f" grades:{grades}")
+print(f" length:{len(grades)}")
+print(f" maximum:{max(grades}")
+print(f" minimum:{min(grades}")
+print(f" sum:{sum(grades)}")
+print(f" average:{sum(grades)/len(grades):.2f}")
+print()
+print()
